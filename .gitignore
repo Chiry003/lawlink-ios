@@ -1,0 +1,5 @@
+node_modules/
+ios/
+.capacitor/
+dist/
+.DS_Store
